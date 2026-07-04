@@ -11,7 +11,7 @@ namespace HelloApp
 
         static void SayHello()
         {
-            Console.WriteLine("hello everyone");
+            Console.WriteLine("hello");
         }
 
         static void GreetWhite()
